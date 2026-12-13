@@ -1,4 +1,5 @@
 #include <stdio.h>
+
 int main() {
   int i,j,x=0,count=0;
   char kmit[10]="@kmit.in";
@@ -16,13 +17,13 @@ int main() {
         } } } count--;
         printf("%d",count);
         
-        if(email[count]!='@') {
+        if(email[count]!='@') {        // This code only checked the ending email is same as mentioned in code
         if(x==7){ 
           printf("valid");
         } else {
           printf("invalid");
         } } else {
            printf("invalid");
-        }
+        } 
    return 0;
  }
